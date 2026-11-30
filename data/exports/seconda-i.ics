@@ -1206,7 +1206,7 @@ DESCRIPTION:10° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
   finale: Fratta Santa Caterina 2 - 3 Pieve al Toppo\nMarcatori Fratta Sant
  a Caterina: P. Di Lullo (18' pt)\, N. Milighetti (22' pt)\nMarcatori Pieve
   al Toppo: A. Nucci (Rig.) (13' pt)\, P. Menchetti (15' pt)\, P. Menchetti
-  (59' pt)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Second
+  (14' st)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Second
  aCategoria/GironeI/Partita/10.4/fratta-santa-caterina-pieve-al-toppo
 LOCATION:Campo sportivo Fratta Santa Caterina
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/10.4
@@ -1312,11 +1312,12 @@ UID:match-seconda-i-11-ArnoCastiglioniLaterina-FrattaSantaCaterina@calcioto
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Arno Castiglioni Laterina vs Fratta Santa Caterina
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/11.1/arno-castiglioni-laterina-fra
- tta-santa-caterina
+SUMMARY:Arno Castiglioni Laterina vs Fratta Santa Caterina (1-0)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Arno Castiglioni Laterina 1 - 0 Fratta Santa Caterina\nMarcatori 
+ Arno Castiglioni Laterina: C. Pancioni\nDettagli e formazioni: https://www
+ .tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.1/arno-castigli
+ oni-laterina-fratta-santa-caterina
 LOCATION:Campo sportivo Arno Castiglioni Laterina
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.1
  /arno-castiglioni-laterina-fratta-santa-caterina
@@ -1327,10 +1328,12 @@ UID:match-seconda-i-11-FortisArezzo-Guazzino@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Fortis Arezzo vs Guazzino
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/11.2/fortis-arezzo-guazzino
+SUMMARY:Fortis Arezzo vs Guazzino (1-2)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Fortis Arezzo 1 - 2 Guazzino\nMarcatori Fortis Arezzo: L. Raiola\
+ nMarcatori Guazzino: A. De Luca\, A. De Luca\nDettagli e formazioni: https
+ ://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.2/fortis-
+ arezzo-guazzino
 LOCATION:Campo sportivo Fortis Arezzo
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.2
  /fortis-arezzo-guazzino
@@ -1341,10 +1344,12 @@ UID:match-seconda-i-11-Fratticciola-Pratovecchio@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Fratticciola vs Pratovecchio
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/11.3/fratticciola-pratovecchio
+SUMMARY:Fratticciola vs Pratovecchio (3-1)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Fratticciola 3 - 1 Pratovecchio\nMarcatori Fratticciola: A. Ander
+ ini\, A. Anderini\, E. Sina\nDettagli e formazioni: https://www.tuttocampo
+ .it/Toscana/SecondaCategoria/GironeI/Partita/11.3/fratticciola-pratovecchi
+ o
 LOCATION:Campo sportivo Fratticciola
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.3
  /fratticciola-pratovecchio
@@ -1355,9 +1360,10 @@ UID:match-seconda-i-11-FulgorCastelfranco-Bucine@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Fulgor Castelfranco vs Bucine
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
+SUMMARY:Fulgor Castelfranco vs Bucine (2-0)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Fulgor Castelfranco 2 - 0 Bucine\nMarcatori Fulgor Castelfranco: 
+ L. Aglietti\, G. Paolo\nDettagli e formazioni: https://www.tuttocampo.it/T
  oscana/SecondaCategoria/GironeI/Partita/11.4/fulgor-castelfranco-bucine
 LOCATION:Campo sportivo Fulgor Castelfranco
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.4
@@ -1370,9 +1376,11 @@ UID:match-seconda-i-11-MarinoMercatoSubbiano-CalcioPestello@calciotoscana.l
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Marino Mercato Subbiano vs Calcio Pestello
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
+SUMMARY:Marino Mercato Subbiano vs Calcio Pestello (3-1)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Marino Mercato Subbiano 3 - 1 Calcio Pestello\nMarcatori Marino M
+ ercato Subbiano: M. Mannelli\, A. La Ferla\, N. Marraghini\nMarcatori Calc
+ io Pestello: S. Hibraj\nDettagli e formazioni: https://www.tuttocampo.it/T
  oscana/SecondaCategoria/GironeI/Partita/11.6/marino-mercato-subbiano-calci
  o-pestello
 LOCATION:Campo sportivo Marino Mercato Subbiano
@@ -1385,10 +1393,12 @@ UID:match-seconda-i-11-PievealToppo-ArezzoFA@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Pieve al Toppo vs Arezzo FA
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/11.7/pieve-al-toppo-arezzo-fa
+SUMMARY:Pieve al Toppo vs Arezzo FA (1-2)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Pieve al Toppo 1 - 2 Arezzo FA\nMarcatori Pieve al Toppo: G. Mart
+ elli (48' st)\nMarcatori Arezzo FA: L. Zelli (31' st)\, A. Falsini (46' st
+ )\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/SecondaCategor
+ ia/GironeI/Partita/11.7/pieve-al-toppo-arezzo-fa
 LOCATION:Campo sportivo Pieve al Toppo
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.7
  /pieve-al-toppo-arezzo-fa
@@ -1399,10 +1409,11 @@ UID:match-seconda-i-11-Rassina-Poppi@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Rassina vs Poppi
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/11.8/rassina-poppi
+SUMMARY:Rassina vs Poppi (0-2)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Rassina 0 - 2 Poppi\nMarcatori Poppi: M. Fiorini\, M. Fiorini\nDe
+ ttagli e formazioni: https://www.tuttocampo.it/Toscana/SecondaCategoria/Gi
+ roneI/Partita/11.8/rassina-poppi
 LOCATION:Campo sportivo Rassina
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.8
  /rassina-poppi
@@ -1414,11 +1425,13 @@ UID:match-seconda-i-11-ValdichianaCalcio-VaggioPiandisc1932@calciotoscana.l
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Valdichiana Calcio vs Vaggio Piandiscò 1932
-DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/11.5/valdichiana-calcio-vaggio-pia
- ndisc-1932
+SUMMARY:Valdichiana Calcio vs Vaggio Piandiscò 1932 (2-1)
+DESCRIPTION:11° Giornata - Seconda Categoria Toscana - Girone I\nRisultato
+  finale: Valdichiana Calcio 2 - 1 Vaggio Piandiscò 1932\nMarcatori Valdic
+ hiana Calcio: M. Sodiq (10' st)\, M. Sodiq (Rig.) (16' st)\nMarcatori Vagg
+ io Piandiscò 1932: M. Verdun (26' st)\nDettagli e formazioni: https://www
+ .tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.5/valdichiana-c
+ alcio-vaggio-piandisc-1932
 LOCATION:Campo sportivo Valdichiana Calcio
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/11.5
  /valdichiana-calcio-vaggio-piandisc-1932
@@ -1541,6 +1554,20 @@ URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/12.8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:match-seconda-i-13-PievealToppo-Guazzino@calciotoscana.local
+DTSTAMP:20261212T143000Z
+DTSTART;TZID=Europe/Rome:20261212T143000
+DTEND;TZID=Europe/Rome:20261212T161500
+SUMMARY:Pieve al Toppo vs Guazzino
+DESCRIPTION:13° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
+ n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
+ oscana/SecondaCategoria/GironeI/Partita/13.8/pieve-al-toppo-guazzino
+LOCATION:Campo sportivo Pieve al Toppo
+URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.8
+ /pieve-al-toppo-guazzino
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:match-seconda-i-13-ArnoCastiglioniLaterina-VaggioPiandisc1932@calciotos
  cana.local
 DTSTAMP:20261213T143000Z
@@ -1627,20 +1654,6 @@ DESCRIPTION:13° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
 LOCATION:Campo sportivo Marino Mercato Subbiano
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.7
  /marino-mercato-subbiano-arezzo-fa
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-seconda-i-13-PievealToppo-Guazzino@calciotoscana.local
-DTSTAMP:20261213T143000Z
-DTSTART;TZID=Europe/Rome:20261213T143000
-DTEND;TZID=Europe/Rome:20261213T161500
-SUMMARY:Pieve al Toppo vs Guazzino
-DESCRIPTION:13° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/13.8/pieve-al-toppo-guazzino
-LOCATION:Campo sportivo Pieve al Toppo
-URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.8
- /pieve-al-toppo-guazzino
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

@@ -1463,17 +1463,33 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-terza-arezzo-11-BadiaAgnano-SanMarcoLaSella@calciotoscana.local
-DTSTAMP:20261129T143000Z
-DTSTART;TZID=Europe/Rome:20261129T143000
-DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Badia Agnano vs San Marco La Sella
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.1/badia-agnano-san-marco-l
- a-sella
+DTSTAMP:20261128T143000Z
+DTSTART;TZID=Europe/Rome:20261128T143000
+DTEND;TZID=Europe/Rome:20261128T161500
+SUMMARY:Badia Agnano vs San Marco La Sella (0-0)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Badia Agnano 0 - 0 San Marco La Sella\nDettagli e formazioni: ht
+ tps://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/11.1/
+ badia-agnano-san-marco-la-sella
 LOCATION:Campo sportivo Badia Agnano
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.1/badia-agnano-san-marco-la-sella
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-terza-arezzo-11-Monterchiese-Montecchio@calciotoscana.local
+DTSTAMP:20261128T143000Z
+DTSTART;TZID=Europe/Rome:20261128T143000
+DTEND;TZID=Europe/Rome:20261128T161500
+SUMMARY:Monterchiese vs Montecchio (1-2)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Monterchiese 1 - 2 Montecchio\nMarcatori Monterchiese: V. Carrio
+ la (8' st)\nMarcatori Montecchio: M. Fabbroni\, F. Tanini\nDettagli e form
+ azioni: https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Par
+ tita/11.4/monterchiese-montecchio
+LOCATION:Campo sportivo Monterchiese
+URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
+ 11.4/monterchiese-montecchio
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1481,11 +1497,12 @@ UID:match-terza-arezzo-11-LoreseCalcio-SanLeolino@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Lorese Calcio vs San Leolino
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.2/lorese-calcio-san-leolin
- o
+SUMMARY:Lorese Calcio vs San Leolino (3-1)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Lorese Calcio 3 - 1 San Leolino\nMarcatori Lorese Calcio: F. Ras
+ panti\, F. Raspanti\, Y. Rossi\nMarcatori San Leolino: E. Malaj\nDettagli 
+ e formazioni: https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArez
+ zo/Partita/11.2/lorese-calcio-san-leolino
 LOCATION:Campo sportivo Lorese Calcio
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.2/lorese-calcio-san-leolino
@@ -1496,28 +1513,14 @@ UID:match-terza-arezzo-11-Monsigliolo-AtleticoValdambra@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Monsigliolo vs Atletico Valdambra
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.3/monsigliolo-atletico-val
- dambra
+SUMMARY:Monsigliolo vs Atletico Valdambra (0-1)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Monsigliolo 0 - 1 Atletico Valdambra\nMarcatori Atletico Valdamb
+ ra: M. Rida\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Terz
+ aCategoria/GironeAArezzo/Partita/11.3/monsigliolo-atletico-valdambra
 LOCATION:Campo sportivo Monsigliolo
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.3/monsigliolo-atletico-valdambra
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-terza-arezzo-11-Monterchiese-Montecchio@calciotoscana.local
-DTSTAMP:20261129T143000Z
-DTSTART;TZID=Europe/Rome:20261129T143000
-DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Monterchiese vs Montecchio
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.4/monterchiese-montecchio
-LOCATION:Campo sportivo Monterchiese
-URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
- 11.4/monterchiese-montecchio
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1525,11 +1528,11 @@ UID:match-terza-arezzo-11-PianDiSc-BadiaaRotiCalcio@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Pian Di Scò vs Badia a Roti Calcio
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.5/pian-di-sc-badia-a-roti-
- calcio
+SUMMARY:Pian Di Scò vs Badia a Roti Calcio (1-0)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Pian Di Scò 1 - 0 Badia a Roti Calcio\nMarcatori Pian Di Scò: 
+ M. Giulio\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/TerzaC
+ ategoria/GironeAArezzo/Partita/11.5/pian-di-sc-badia-a-roti-calcio
 LOCATION:Campo sportivo Pian Di Scò
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.5/pian-di-sc-badia-a-roti-calcio
@@ -1540,10 +1543,12 @@ UID:match-terza-arezzo-11-Terontola-Sangiustinese@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Terontola vs Sangiustinese
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.6/terontola-sangiustinese
+SUMMARY:Terontola vs Sangiustinese (2-1)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Terontola 2 - 1 Sangiustinese\nMarcatori Terontola: D. Colarusso
+  (25' pt)\, A. Sgaragli (Rig.) (39' st)\nMarcatori Sangiustinese: M. Ezzar
+ ouali\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/TerzaCateg
+ oria/GironeAArezzo/Partita/11.6/terontola-sangiustinese
 LOCATION:Campo sportivo Terontola
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.6/terontola-sangiustinese
@@ -1554,11 +1559,11 @@ UID:match-terza-arezzo-11-Tregozzano-ColonnaIndicatore@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Tregozzano vs Colonna Indicatore
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.7/tregozzano-colonna-indic
- atore
+SUMMARY:Tregozzano vs Colonna Indicatore (0-1)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Tregozzano 0 - 1 Colonna Indicatore\nMarcatori Colonna Indicator
+ e: J. Acquisti\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/T
+ erzaCategoria/GironeAArezzo/Partita/11.7/tregozzano-colonna-indicatore
 LOCATION:Campo sportivo Tregozzano
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.7/tregozzano-colonna-indicatore
@@ -1569,10 +1574,11 @@ UID:match-terza-arezzo-11-Tuscar-Faellese@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Tuscar vs Faellese
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.8/tuscar-faellese
+SUMMARY:Tuscar vs Faellese (1-0)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Tuscar 1 - 0 Faellese\nMarcatori Tuscar: A. Giustini (40' st)\nD
+ ettagli e formazioni: https://www.tuttocampo.it/Toscana/TerzaCategoria/Gir
+ oneAArezzo/Partita/11.8/tuscar-faellese
 LOCATION:Campo sportivo Tuscar
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.8/tuscar-faellese
@@ -1583,10 +1589,12 @@ UID:match-terza-arezzo-11-VirtusArezzo-Pietraia@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Virtus Arezzo vs Pietraia
-DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/11.9/virtus-arezzo-pietraia
+SUMMARY:Virtus Arezzo vs Pietraia (1-4)
+DESCRIPTION:11° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Virtus Arezzo 1 - 4 Pietraia\nMarcatori Virtus Arezzo: S. Brando
+ \nMarcatori Pietraia: S. Pica\, F. Marchettoni\, AUTOGOL\, L. Criscuolo (R
+ ig.)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/TerzaCatego
+ ria/GironeAArezzo/Partita/11.9/virtus-arezzo-pietraia
 LOCATION:Campo sportivo Virtus Arezzo
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  11.9/virtus-arezzo-pietraia

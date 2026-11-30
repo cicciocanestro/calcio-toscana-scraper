@@ -1330,10 +1330,11 @@ DTEND;TZID=Europe/Rome:20261122T161500
 SUMMARY:Centro Storico Lebowski vs Acquaviva (2-5)
 DESCRIPTION:11° Giornata - Promozione Toscana - Girone C\nRisultato finale
  : Centro Storico Lebowski 2 - 5 Acquaviva\nMarcatori Centro Storico Lebows
- ki: M. Diaby (10' st)\, T. Ciabatti (35' st)\nMarcatori Acquaviva: E. Anto
- lini\, L. Leonardi\, L. Cacciamano\, K. Voroneanu\, L. Contemori (3' pt)\n
- Dettagli e formazioni: https://www.tuttocampo.it/Toscana/Promozione/Girone
- C/Partita/11.3/centro-storico-lebowski-acquaviva
+ ki: M. Diaby (10' st)\, T. Ciabatti (46' st)\nMarcatori Acquaviva: L. Cont
+ emori (3' pt)\, E. Antolini (36' pt)\, AUTOGOL (44' pt)\, L. Cacciamano (3
+ 0' st)\, K. Voroneanu (47' st)\nDettagli e formazioni: https://www.tuttoca
+ mpo.it/Toscana/Promozione/GironeC/Partita/11.3/centro-storico-lebowski-acq
+ uaviva
 LOCATION:Campo sportivo Centro Storico Lebowski
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/11.3/centr
  o-storico-lebowski-acquaviva
@@ -1346,10 +1347,10 @@ DTSTART;TZID=Europe/Rome:20261122T143000
 DTEND;TZID=Europe/Rome:20261122T161500
 SUMMARY:Cubino vs AG Dicomano (2-3)
 DESCRIPTION:11° Giornata - Promozione Toscana - Girone C\nRisultato finale
- : Cubino 2 - 3 AG Dicomano\nMarcatori Cubino: S. Ulivi\, I. Paggetti\nMarc
- atori AG Dicomano: M. Bachi\, M. Bachi (Rig.)\, M. Bachi\nDettagli e forma
- zioni: https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/11.4/c
- ubino-ag-dicomano
+ : Cubino 2 - 3 AG Dicomano\nMarcatori Cubino: S. Ulivi (23' pt)\, I. Pagge
+ tti (45' pt)\nMarcatori AG Dicomano: M. Bachi (15' pt)\, M. Bachi (Rig.) (
+ 29' pt)\, M. Bachi (5' st)\nDettagli e formazioni: https://www.tuttocampo.
+ it/Toscana/Promozione/GironeC/Partita/11.4/cubino-ag-dicomano
 LOCATION:Campo sportivo Cubino
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/11.4/cubin
  o-ag-dicomano
@@ -1363,8 +1364,8 @@ DTEND;TZID=Europe/Rome:20261122T161500
 SUMMARY:Ideal Club Incisa vs Casentino (1-0)
 DESCRIPTION:11° Giornata - Promozione Toscana - Girone C\nRisultato finale
  : Ideal Club Incisa 1 - 0 Casentino\nMarcatori Ideal Club Incisa: D. Espin
- osa\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Promozione/G
- ironeC/Partita/11.5/ideal-club-incisa-casentino
+ osa (10' st)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Pro
+ mozione/GironeC/Partita/11.5/ideal-club-incisa-casentino
 LOCATION:Campo sportivo Ideal Club Incisa
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/11.5/ideal
  -club-incisa-casentino
@@ -1392,9 +1393,9 @@ DTSTART;TZID=Europe/Rome:20261122T143000
 DTEND;TZID=Europe/Rome:20261122T161500
 SUMMARY:Pontassieve vs Resco Reggello (1-0)
 DESCRIPTION:11° Giornata - Promozione Toscana - Girone C\nRisultato finale
- : Pontassieve 1 - 0 Resco Reggello\nMarcatori Pontassieve: A. Cragno\nDett
- agli e formazioni: https://www.tuttocampo.it/Toscana/Promozione/GironeC/Pa
- rtita/11.7/pontassieve-resco-reggello
+ : Pontassieve 1 - 0 Resco Reggello\nMarcatori Pontassieve: A. Cragno (18' 
+ pt)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Promozione/G
+ ironeC/Partita/11.7/pontassieve-resco-reggello
 LOCATION:Campo sportivo Pontassieve
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/11.7/ponta
  ssieve-resco-reggello
@@ -1407,7 +1408,7 @@ DTSTART;TZID=Europe/Rome:20261122T143000
 DTEND;TZID=Europe/Rome:20261122T161500
 SUMMARY:Sinalunghese vs Affrico (1-0)
 DESCRIPTION:11° Giornata - Promozione Toscana - Girone C\nRisultato finale
- : Sinalunghese 1 - 0 Affrico\nMarcatori Sinalunghese: D. Bucaletti (26' st
+ : Sinalunghese 1 - 0 Affrico\nMarcatori Sinalunghese: D. Bucaletti (25' st
  )\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Promozione/Gir
  oneC/Partita/11.8/sinalunghese-affrico
 LOCATION:Campo sportivo Sinalunghese
@@ -1417,16 +1418,34 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:match-promozione-c-12-Acquaviva-NuovaFoiano@calciotoscana.local
-DTSTAMP:20261129T143000Z
-DTSTART;TZID=Europe/Rome:20261129T143000
-DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Acquaviva vs Nuova Foiano
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.1/acquaviva-nuova-foiano
+DTSTAMP:20261128T143000Z
+DTSTART;TZID=Europe/Rome:20261128T143000
+DTEND;TZID=Europe/Rome:20261128T161500
+SUMMARY:Acquaviva vs Nuova Foiano (0-1)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : Acquaviva 0 - 1 Nuova Foiano\nMarcatori Nuova Foiano: G. Guerrini (38' s
+ t)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Promozione/Gi
+ roneC/Partita/12.1/acquaviva-nuova-foiano
 LOCATION:Campo sportivo Acquaviva
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.1/acqua
  viva-nuova-foiano
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-promozione-c-12-RescoReggello-IdealClubIncisa@calciotoscana.local
+DTSTAMP:20261128T143000Z
+DTSTART;TZID=Europe/Rome:20261128T143000
+DTEND;TZID=Europe/Rome:20261128T161500
+SUMMARY:Resco Reggello vs Ideal Club Incisa (2-2)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : Resco Reggello 2 - 2 Ideal Club Incisa\nMarcatori Resco Reggello: E. Foc
+ ardi (Rig.) (44' pt)\, G. Iommazzo (11' st)\nMarcatori Ideal Club Incisa: 
+ C. Giusti (38' pt)\, M. Merola Raimondo (46' st)\nDettagli e formazioni: h
+ ttps://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.7/resco-reg
+ gello-ideal-club-incisa
+LOCATION:Campo sportivo Resco Reggello
+URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.7/resco
+ -reggello-ideal-club-incisa
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1434,10 +1453,12 @@ UID:match-promozione-c-12-AGDicomano-Alberoro1977@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:AG Dicomano vs Alberoro 1977
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.2/ag-dicomano-alberoro-1977
+SUMMARY:AG Dicomano vs Alberoro 1977 (3-1)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : AG Dicomano 3 - 1 Alberoro 1977\nMarcatori AG Dicomano: G. Minischetti (
+ 18' st)\, G. Minischetti (38' st)\, M. Bachi (45' st)\nMarcatori Alberoro 
+ 1977: K. Alomar (10' st)\nDettagli e formazioni: https://www.tuttocampo.it
+ /Toscana/Promozione/GironeC/Partita/12.2/ag-dicomano-alberoro-1977
 LOCATION:Campo sportivo AG Dicomano
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.2/ag-di
  comano-alberoro-1977
@@ -1448,10 +1469,11 @@ UID:match-promozione-c-12-Casentino-AudaceGalluzzo@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Casentino vs Audace Galluzzo
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.3/casentino-audace-galluzzo
+SUMMARY:Casentino vs Audace Galluzzo (0-0)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : Casentino 0 - 0 Audace Galluzzo\nDettagli e formazioni: https://www.tutt
+ ocampo.it/Toscana/Promozione/GironeC/Partita/12.3/casentino-audace-galluzz
+ o
 LOCATION:Campo sportivo Casentino
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.3/casen
  tino-audace-galluzzo
@@ -1463,27 +1485,15 @@ UID:match-promozione-c-12-CortonaCamuciaCalcio-Pontassieve@calciotoscana.lo
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Cortona Camucia Calcio vs Pontassieve
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.4/cortona-camucia-calcio-pontassieve
+SUMMARY:Cortona Camucia Calcio vs Pontassieve (1-2)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : Cortona Camucia Calcio 1 - 2 Pontassieve\nMarcatori Cortona Camucia Calc
+ io: Seck (16' st)\nMarcatori Pontassieve: M. Fantechi (20' pt)\, M. Di Vic
+ o (8' st)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/Promoz
+ ione/GironeC/Partita/12.4/cortona-camucia-calcio-pontassieve
 LOCATION:Campo sportivo Cortona Camucia Calcio
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.4/corto
  na-camucia-calcio-pontassieve
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-promozione-c-12-Cubino-CentroStoricoLebowski@calciotoscana.local
-DTSTAMP:20261129T143000Z
-DTSTART;TZID=Europe/Rome:20261129T143000
-DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Cubino vs Centro Storico Lebowski
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.5/cubino-centro-storico-lebowski
-LOCATION:Campo sportivo Cubino
-URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.5/cubin
- o-centro-storico-lebowski
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1491,27 +1501,14 @@ UID:match-promozione-c-12-Montagnano1966-Sinalunghese@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Montagnano 1966 vs Sinalunghese
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.6/montagnano-1966-sinalunghese
+SUMMARY:Montagnano 1966 vs Sinalunghese (0-2)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : Montagnano 1966 0 - 2 Sinalunghese\nMarcatori Sinalunghese: L. Mazza (2'
+  pt)\, F. Ferretti (41' st)\nDettagli e formazioni: https://www.tuttocampo
+ .it/Toscana/Promozione/GironeC/Partita/12.6/montagnano-1966-sinalunghese
 LOCATION:Campo sportivo Montagnano 1966
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.6/monta
  gnano-1966-sinalunghese
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-promozione-c-12-RescoReggello-IdealClubIncisa@calciotoscana.local
-DTSTAMP:20261129T143000Z
-DTSTART;TZID=Europe/Rome:20261129T143000
-DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Resco Reggello vs Ideal Club Incisa
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.7/resco-reggello-ideal-club-incisa
-LOCATION:Campo sportivo Resco Reggello
-URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.7/resco
- -reggello-ideal-club-incisa
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1519,13 +1516,29 @@ UID:match-promozione-c-12-Settignanese-Affrico@calciotoscana.local
 DTSTAMP:20261129T143000Z
 DTSTART;TZID=Europe/Rome:20261129T143000
 DTEND;TZID=Europe/Rome:20261129T161500
-SUMMARY:Settignanese vs Affrico
-DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nPartita in progr
- amma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/
- Promozione/GironeC/Partita/12.8/settignanese-affrico
+SUMMARY:Settignanese vs Affrico (0-0)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : Settignanese 0 - 0 Affrico\nDettagli e formazioni: https://www.tuttocamp
+ o.it/Toscana/Promozione/GironeC/Partita/12.8/settignanese-affrico
 LOCATION:Campo sportivo Settignanese
 URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.8/setti
  gnanese-affrico
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:match-promozione-c-12-Cubino-CentroStoricoLebowski@calciotoscana.local
+DTSTAMP:20261129T173000Z
+DTSTART;TZID=Europe/Rome:20261129T173000
+DTEND;TZID=Europe/Rome:20261129T191500
+SUMMARY:Cubino vs Centro Storico Lebowski (2-2)
+DESCRIPTION:12° Giornata - Promozione Toscana - Girone C\nRisultato finale
+ : Cubino 2 - 2 Centro Storico Lebowski\nMarcatori Cubino: A. Marzoli (37' 
+ pt)\, L. Bargioni (18' st)\nMarcatori Centro Storico Lebowski: G. Vangi (2
+ 5' pt)\, G. Vangi (35' pt)\nDettagli e formazioni: https://www.tuttocampo.
+ it/Toscana/Promozione/GironeC/Partita/12.5/cubino-centro-storico-lebowski
+LOCATION:Campo sportivo Cubino
+URL:https://www.tuttocampo.it/Toscana/Promozione/GironeC/Partita/12.5/cubin
+ o-centro-storico-lebowski
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
