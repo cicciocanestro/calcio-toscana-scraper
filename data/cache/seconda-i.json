@@ -8,9 +8,9 @@
   "province": "",
   "url": "https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Risultati",
   "roundID": "TO.2.I",
-  "currentMatchDay": 1,
+  "currentMatchDay": 11,
   "totalMatchDays": 30,
-  "lastUpdated": "2026-11-30T02:17:33.782Z",
+  "lastUpdated": "2026-11-30T20:37:42.743Z",
   "standings": [
     {
       "position": 1,
@@ -1946,7 +1946,7 @@
           "dateTime": "2026-11-29T14:30:00",
           "homeScorers": [
             "L. Aglietti",
-            "G. Paolo"
+            "P. Gionti"
           ],
           "awayScorers": [],
           "homeLogo": "https://b2-content.tuttocampo.it/Teams/40/19960.png?v=3",
