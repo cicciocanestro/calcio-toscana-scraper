@@ -1601,15 +1601,32 @@ URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:match-terza-arezzo-12-SanLeolino-PianDiSc@calciotoscana.local
+DTSTAMP:20261205T143000Z
+DTSTART;TZID=Europe/Rome:20261205T143000
+DTEND;TZID=Europe/Rome:20261205T161500
+SUMMARY:San Leolino vs Pian Di Scò (2-2)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: San Leolino 2 - 2 Pian Di Scò\nMarcatori San Leolino: T. Martin
+ i\, E. Malaj\nMarcatori Pian Di Scò: A. Granieri\, C. Papi\nDettagli e fo
+ rmazioni: https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/P
+ artita/12.7/san-leolino-pian-di-sc
+LOCATION:Campo sportivo San Leolino
+URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
+ 12.7/san-leolino-pian-di-sc
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:match-terza-arezzo-12-AtleticoValdambra-Montecchio@calciotoscana.local
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:Atletico Valdambra vs Montecchio
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.1/atletico-valdambra-monte
- cchio
+SUMMARY:Atletico Valdambra vs Montecchio (2-2)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Atletico Valdambra 2 - 2 Montecchio\nMarcatori Atletico Valdambr
+ a: F. Roghi\, A. Moci\nMarcatori Montecchio: M. Salvietti\, E. Capaccioli\
+ nDettagli e formazioni: https://www.tuttocampo.it/Toscana/TerzaCategoria/G
+ ironeAArezzo/Partita/12.1/atletico-valdambra-montecchio
 LOCATION:Campo sportivo Atletico Valdambra
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.1/atletico-valdambra-montecchio
@@ -1620,11 +1637,12 @@ UID:match-terza-arezzo-12-BadiaaRotiCalcio-Monterchiese@calciotoscana.local
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:Badia a Roti Calcio vs Monterchiese
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.2/badia-a-roti-calcio-mont
- erchiese
+SUMMARY:Badia a Roti Calcio vs Monterchiese (3-1)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Badia a Roti Calcio 3 - 1 Monterchiese\nMarcatori Badia a Roti C
+ alcio: R. Rotesi\, R. Rotesi\, K. Kreku\nMarcatori Monterchiese: N. Terzi 
+ (Rig.)\nDettagli e formazioni: https://www.tuttocampo.it/Toscana/TerzaCate
+ goria/GironeAArezzo/Partita/12.2/badia-a-roti-calcio-monterchiese
 LOCATION:Campo sportivo Badia a Roti Calcio
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.2/badia-a-roti-calcio-monterchiese
@@ -1636,11 +1654,13 @@ UID:match-terza-arezzo-12-ColonnaIndicatore-VirtusArezzo@calciotoscana.loca
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:Colonna Indicatore vs Virtus Arezzo
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.3/colonna-indicatore-virtu
- s-arezzo
+SUMMARY:Colonna Indicatore vs Virtus Arezzo (9-0)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Colonna Indicatore 9 - 0 Virtus Arezzo\nMarcatori Colonna Indica
+ tore: L. Nocenti\, L. Nocenti\, S. Sobhy (Rig.)\, L. Nocenti\, L. Nocenti\
+ , J. Acquisti\, AUTOGOL\, S. Sobhy\, T. Vannini\nDettagli e formazioni: ht
+ tps://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/12.3/
+ colonna-indicatore-virtus-arezzo
 LOCATION:Campo sportivo Colonna Indicatore
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.3/colonna-indicatore-virtus-arezzo
@@ -1651,10 +1671,11 @@ UID:match-terza-arezzo-12-Faellese-Monsigliolo@calciotoscana.local
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:Faellese vs Monsigliolo
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.4/faellese-monsigliolo
+SUMMARY:Faellese vs Monsigliolo (3-0)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Faellese 3 - 0 Monsigliolo\nMarcatori Faellese: F. Ponti\, D. To
+ ure\, A. Selloumi\nDettagli e formazioni: https://www.tuttocampo.it/Toscan
+ a/TerzaCategoria/GironeAArezzo/Partita/12.4/faellese-monsigliolo
 LOCATION:Campo sportivo Faellese
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.4/faellese-monsigliolo
@@ -1665,27 +1686,15 @@ UID:match-terza-arezzo-12-Pietraia-Terontola@calciotoscana.local
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:Pietraia vs Terontola
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.5/pietraia-terontola
+SUMMARY:Pietraia vs Terontola (2-2)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Pietraia 2 - 2 Terontola\nMarcatori Pietraia: L. Criscuolo\, G. 
+ Pici\nMarcatori Terontola: A. Baldassarri\, E. Dyla\nDettagli e formazioni
+ : https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/1
+ 2.5/pietraia-terontola
 LOCATION:Campo sportivo Pietraia
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.5/pietraia-terontola
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-terza-arezzo-12-SanLeolino-PianDiSc@calciotoscana.local
-DTSTAMP:20261206T143000Z
-DTSTART;TZID=Europe/Rome:20261206T143000
-DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:San Leolino vs Pian Di Scò
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.7/san-leolino-pian-di-sc
-LOCATION:Campo sportivo San Leolino
-URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
- 12.7/san-leolino-pian-di-sc
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
@@ -1693,11 +1702,12 @@ UID:match-terza-arezzo-12-SanMarcoLaSella-Tuscar@calciotoscana.local
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:San Marco La Sella vs Tuscar
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.6/san-marco-la-sella-tusca
- r
+SUMMARY:San Marco La Sella vs Tuscar (2-0)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: San Marco La Sella 2 - 0 Tuscar\nMarcatori San Marco La Sella: D
+ . Massai\, L. Mugnai (33' st)\nDettagli e formazioni: https://www.tuttocam
+ po.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/12.6/san-marco-la-sella
+ -tuscar
 LOCATION:Campo sportivo San Marco La Sella
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.6/san-marco-la-sella-tuscar
@@ -1708,11 +1718,12 @@ UID:match-terza-arezzo-12-Sangiustinese-BadiaAgnano@calciotoscana.local
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:Sangiustinese vs Badia Agnano
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.8/sangiustinese-badia-agna
- no
+SUMMARY:Sangiustinese vs Badia Agnano (2-2)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Sangiustinese 2 - 2 Badia Agnano\nMarcatori Sangiustinese: R. Ca
+ stellucci\, N. Sensini\nMarcatori Badia Agnano: C. Mugnai\, L. Erpici\nDet
+ tagli e formazioni: https://www.tuttocampo.it/Toscana/TerzaCategoria/Giron
+ eAArezzo/Partita/12.8/sangiustinese-badia-agnano
 LOCATION:Campo sportivo Sangiustinese
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.8/sangiustinese-badia-agnano
@@ -1723,10 +1734,12 @@ UID:match-terza-arezzo-12-Tregozzano-LoreseCalcio@calciotoscana.local
 DTSTAMP:20261206T143000Z
 DTSTART;TZID=Europe/Rome:20261206T143000
 DTEND;TZID=Europe/Rome:20261206T161500
-SUMMARY:Tregozzano vs Lorese Calcio
-DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nPartita 
- in programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/
- Toscana/TerzaCategoria/GironeAArezzo/Partita/12.9/tregozzano-lorese-calcio
+SUMMARY:Tregozzano vs Lorese Calcio (1-5)
+DESCRIPTION:12° Giornata - Terza Categoria Arezzo - Girone Unico\nRisultat
+ o finale: Tregozzano 1 - 5 Lorese Calcio\nMarcatori Tregozzano: M. Ferrazz
+ ano\nMarcatori Lorese Calcio: F. Raspanti\, F. Raspanti\, F. Celindi\, D. 
+ Chisci\, Y. Mazroui\nDettagli e formazioni: https://www.tuttocampo.it/Tosc
+ ana/TerzaCategoria/GironeAArezzo/Partita/12.9/tregozzano-lorese-calcio
 LOCATION:Campo sportivo Tregozzano
 URL:https://www.tuttocampo.it/Toscana/TerzaCategoria/GironeAArezzo/Partita/
  12.9/tregozzano-lorese-calcio
