@@ -1564,6 +1564,20 @@ URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/12.8
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:match-seconda-i-13-Fratticciola-Rassina@calciotoscana.local
+DTSTAMP:20261212T143000Z
+DTSTART;TZID=Europe/Rome:20261212T143000
+DTEND;TZID=Europe/Rome:20261212T161500
+SUMMARY:Fratticciola vs Rassina
+DESCRIPTION:13° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
+ n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
+ oscana/SecondaCategoria/GironeI/Partita/13.4/fratticciola-rassina
+LOCATION:Campo sportivo Fratticciola
+URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.4
+ /fratticciola-rassina
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:match-seconda-i-13-PievealToppo-Guazzino@calciotoscana.local
 DTSTAMP:20261212T143000Z
 DTSTART;TZID=Europe/Rome:20261212T143000
@@ -1619,20 +1633,6 @@ DESCRIPTION:13° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
 LOCATION:Campo sportivo Fortis Arezzo
 URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.3
  /fortis-arezzo-poppi
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:match-seconda-i-13-Fratticciola-Rassina@calciotoscana.local
-DTSTAMP:20261213T143000Z
-DTSTART;TZID=Europe/Rome:20261213T143000
-DTEND;TZID=Europe/Rome:20261213T161500
-SUMMARY:Fratticciola vs Rassina
-DESCRIPTION:13° Giornata - Seconda Categoria Toscana - Girone I\nPartita i
- n programma alle 14:30\nDettagli e formazioni: https://www.tuttocampo.it/T
- oscana/SecondaCategoria/GironeI/Partita/13.4/fratticciola-rassina
-LOCATION:Campo sportivo Fratticciola
-URL:https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.4
- /fratticciola-rassina
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT

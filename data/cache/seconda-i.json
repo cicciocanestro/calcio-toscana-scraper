@@ -10,7 +10,7 @@
   "roundID": "TO.2.I",
   "currentMatchDay": 12,
   "totalMatchDays": 30,
-  "lastUpdated": "2026-12-07T02:09:32.584Z",
+  "lastUpdated": "2026-12-07T21:08:10.289Z",
   "standings": [
     {
       "position": 1,
@@ -2204,6 +2204,22 @@
       "dayDate": "12|12|2026 - 13|12|2026",
       "matches": [
         {
+          "homeTeam": "Fratticciola",
+          "awayTeam": "Rassina",
+          "homeScore": null,
+          "awayScore": null,
+          "isPlayed": false,
+          "status": "SCHEDULED",
+          "date": "2026-12-12",
+          "time": "14:30",
+          "dateTime": "2026-12-12T14:30:00",
+          "homeScorers": [],
+          "awayScorers": [],
+          "homeLogo": "https://b2-content.tuttocampo.it/Teams/40/750031.png?v=3",
+          "awayLogo": "https://b2-content.tuttocampo.it/Teams/40/915808.png?v=1",
+          "matchLink": "https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.4/fratticciola-rassina"
+        },
+        {
           "homeTeam": "Pieve al Toppo",
           "awayTeam": "Guazzino",
           "homeScore": null,
@@ -2266,22 +2282,6 @@
           "homeLogo": "https://b2-content.tuttocampo.it/Teams/40/1124909.png?v=1",
           "awayLogo": "https://b2-content.tuttocampo.it/Teams/40/930655.png?v=1",
           "matchLink": "https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.3/fortis-arezzo-poppi"
-        },
-        {
-          "homeTeam": "Fratticciola",
-          "awayTeam": "Rassina",
-          "homeScore": null,
-          "awayScore": null,
-          "isPlayed": false,
-          "status": "SCHEDULED",
-          "date": "2026-12-13",
-          "time": "14:30",
-          "dateTime": "2026-12-13T14:30:00",
-          "homeScorers": [],
-          "awayScorers": [],
-          "homeLogo": "https://b2-content.tuttocampo.it/Teams/40/750031.png?v=3",
-          "awayLogo": "https://b2-content.tuttocampo.it/Teams/40/915808.png?v=1",
-          "matchLink": "https://www.tuttocampo.it/Toscana/SecondaCategoria/GironeI/Partita/13.4/fratticciola-rassina"
         },
         {
           "homeTeam": "Fulgor Castelfranco",
